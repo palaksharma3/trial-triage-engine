@@ -2,7 +2,7 @@
 
 An AI-powered clinical trial pre-screening agent that decouples **LLM entity extraction** from **deterministic clinical safety logic**. Built with FastAPI, Pydantic, and the Groq API, it supports omnichannel patient intake (SMS and Web Chat) alongside a real-time Clinical Research Coordinator (CRC) audit dashboard.
 
-> **Live Demo:** `[Paste your Render URL here once deployed]`
+> **Live Demo:** https://trial-triage-engine.onrender.com/
 
 ## Architecture
 
